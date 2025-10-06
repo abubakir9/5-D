@@ -1,0 +1,38 @@
+div{
+    background-color: red;
+    width: 200px;
+    height: 200px;
+    animation-name: anor;
+    animation-delay: 0.5s;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes anor{
+   0%{
+      
+    margin-left: 0;
+    background-color: aqua;
+    border-radius: 100px;
+   }
+   25%{
+     border-radius: 100px;
+    background-color: black;
+    margin-top: 0px;
+    margin-left: 400px;
+   }
+   50%{
+    border-radius: 50px;
+    background-color: pink;
+    margin-top: 200px;
+    margin-left: 400px;
+   }
+   75%{
+    margin-left: 0px;
+    margin-top: 200px;
+   }
+   100%{
+   border-radius: 70px;
+    margin: 0px;
+    background-color:aqua;
+   }
+}
